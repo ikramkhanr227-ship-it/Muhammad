@@ -1,0 +1,6 @@
+{
+  "name": "Al Hanif Dairy Farm",
+  "description": "Professional Dairy Farm Management App for managing animals, feed, employees, attendance, salaries, milk production, tasks, expenses, weather, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
